@@ -34,14 +34,32 @@ Seguimos las instrucciones de la página oficial [Home Assistant](https://www.ho
 1. Bajar la imagen para la Raspberry Pi que vayamos a usar.
 2. Después instalamos el programa [balenaEtcher](https://www.balena.io/etcher/) que nos permitirá grabar la imagen en la tarjeta SD. Yo he usado un adaptador microSD a USB para hacer esto. 
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/hassio1.PNG">
+</p>
+
 3. Ponemos la tarjeta ya flasheada en la Raspberry Pi, conectamos cable de red y alimentación. 
 
 4. Instalamos el programa [Advanced IP Scanner](https://www.advanced-ip-scanner.com/es/) y lo ejecutamos para buscar la dirección ip que tiene nuestra Raspberry.
 
 5. Abrimos el navegador y ponemos http://X.X.X.X:8123 (reemplace X.X.X.X por su dirección ip). 
-Una vez dentro y después de que se haya terminado la instalación, ponemos nuestro nombre, usuario, contraseña y estaría  todo listo para explorar. 
+Una vez dentro y después de que se haya terminado la instalación ... 
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/hassio2.png">
+</p>
+
+Ponemos nuestro nombre, usuario, contraseña y estaría  todo listo para explorar.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/hassio3.png">
+</p>
 
 5. Es conveniente Configurar la ip estática para que siempre sea la misma aunque se reinicie el router. Se puede hacer accediendo a nuestro router y ponerle una dirección estática a nuestro dispositivo (distintos pasos para cada router)  o siguiendo los pasos indicados en la web mediante un stick usb. 
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/hassio4.png">
+</p>
 
 
 # Referencias 
