@@ -17,4 +17,4 @@ Mqtt3.png
 Damos a Save y ya podemos poner en marcha el add-on. De esta manera, ya tenemos un Broker MQTT Mosquito en nuestro servidor hassio.
 Mqtt4.png
 
-# Programa de prueba en el ESP8266 Wemos D1 Mini 
+# Programa de prueba en ESP8266 Wemos D1 Mini 
