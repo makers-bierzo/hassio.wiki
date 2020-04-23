@@ -12,9 +12,18 @@ Después buscamos mqtt e instalamos el add-on oficial MQTT Mosquitto Broker.
 mqtt1.png y mqtt2.png
 
 Antes de la puesta en marcha, nos vamos a la configuración del add-on y ponemos al menos un usuario y una contraseña (a mí sin usuario y contraseña no me funciono en las primeras pruebas que hice) de este modo: 
-Mqtt3.png
+mqtt3.png
 
-Damos a Save y ya podemos poner en marcha el add-on. De esta manera, ya tenemos un Broker MQTT Mosquito en nuestro servidor hassio.
-Mqtt4.png
+Damos a Save y ya podemos poner en marcha el add-on. 
+mqtt4.png
+
+El  último paso es ir a configuración, integraciones y configurar la integración descubierta MQTT. 
+mqtt5.png
+
+Habilitamos el descubrimiento y le damos a enviar.
+mqtt6.png 
+mqtt7.png
+
+De esta manera tan sencilla, ya tenemos un Broker MQTT Mosquito en nuestro servidor hassio.
 
 # Programa de prueba en ESP8266 Wemos D1 Mini 
