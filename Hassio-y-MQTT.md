@@ -11,7 +11,7 @@ Una vez hecha la instalación lo primero que hacemos es ir a Supervisor en el me
 Lo primero que debemos instalar es el File Editor, antes llamado Configurator, necesario para poder acceder a los archivos de configuración del servidor Hassio. Lo buscamos, lo instalamos y lo ponemos en marcha.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/feditor.PNG">
+<img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/feditor.png">
 </p>
 
 Después buscamos mqtt e instalamos el add-on oficial MQTT Mosquitto Broker.
