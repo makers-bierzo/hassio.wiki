@@ -36,7 +36,7 @@ Damos a Save y ya podemos poner en marcha el add-on.
 <img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt4.PNG">
 </p>
 
-El  último paso es ir a configuración, integraciones y configurar la integración descubierta MQTT. 
+El  último paso es ir a Configuración en el menú izquierdo, integraciones y configurar la integración descubierta MQTT. 
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt5.PNG">
@@ -55,9 +55,9 @@ Habilitamos el descubrimiento y le damos a enviar.
 De esta manera tan sencilla, ya tenemos un Broker MQTT Mosquito en nuestro servidor hassio.
 Una forma muy sencilla de comprobar que está en marcha es intentar conectar un cliente mqtt usando el programa [MQTTbox](http://workswithweb.com/mqttbox.html). Yo uso la extensión para Chrome y debe configurarse así:
 
-Protocol - mqtt/tcp
-Host – su dirección ip y puerto 
-El usuario y la contraseña que se haya elegido.
+Protocol - mqtt/tcp  
+Host – su dirección ip y puerto   
+El usuario y la contraseña que se haya elegido.  
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt8.PNG">
