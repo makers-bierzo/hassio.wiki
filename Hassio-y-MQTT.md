@@ -24,13 +24,13 @@ Después buscamos mqtt e instalamos el add-on oficial MQTT Mosquitto Broker.
 <img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt2.PNG">
 </p>
 
-Antes de la puesta en marcha, nos vamos a la configuración del add-on y ponemos al menos un usuario y una contraseña (a mí sin usuario y contraseña no me funciono en las primeras pruebas que hice) de este modo: 
+Antes de la puesta en marcha, nos vamos a la configuración del add-on y ponemos al menos un usuario y una contraseña de este modo: 
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt3.PNG">
 </p>
 
-Damos a Save y ya podemos poner en marcha el add-on. 
+Sin usuario y contraseña no me funciono en las primeras pruebas que hice, damos a Save y ya podemos poner en marcha el add-on. 
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt4.PNG">
