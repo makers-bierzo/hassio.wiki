@@ -25,7 +25,7 @@ Para estos modelos de Raspberry Pi hay disponible una imagen, en este momento, e
 
 También será necesaria una tarjeta micro SD recomendada de al menos 32 gigas. 
 
-Y una conexión a Internet recomendado mediante cable de red.  
+Y una conexión a Internet recomendada mediante cable de red.  
 
 # Instalación
 
