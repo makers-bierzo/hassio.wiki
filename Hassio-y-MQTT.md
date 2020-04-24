@@ -53,17 +53,17 @@ Habilitamos el descubrimiento y le damos a enviar.
 </p>
 
 De esta manera tan sencilla, ya tenemos un Broker MQTT Mosquito en nuestro servidor hassio.
-Una forma muy sencilla de comprobar que está en marcha es intentar conectar un cliente mqtt usando el programa [MQTTbox](http://workswithweb.com/mqttbox.html). Yo uso la extensión para Chrome y debe configurarse así:
+Una forma fácil de comprobar que está en marcha es intentar conectar un cliente mqtt usando el programa [MQTTbox](http://workswithweb.com/mqttbox.html). Yo uso la extensión para Chrome y debe configurarse así:
 
 Protocol - mqtt/tcp  
 Host – su dirección ip y puerto   
-El usuario y la contraseña que se haya elegido.  
+El usuario y la contraseña que se haya configurado en el add-on.  
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt8.PNG">
 </p>
 
-Si todo ha ido bien deberíamos de establecer la conexión con nuestro broker MQTT. Con este programa también podremos suscribirnos a topics y publicar un topic para asegurarnos de que todo funciona correctamente.
+Si todo ha ido bien, deberíamos de establecer la conexión con nuestro broker MQTT. Con este programa también podremos suscribirnos a topics y publicar un topic para asegurarnos de que todo funciona correctamente.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt9.PNG">
@@ -73,23 +73,23 @@ Si todo ha ido bien deberíamos de establecer la conexión con nuestro broker MQ
 
 El código se desarrollo en Visual Studio Code con Platformio y esta [aquí](https://github.com/makers-bierzo/hassio/tree/master/src/hassio_mqtt_01). En el encabezado del código hay una breve descripción de lo que hace y está basado en este post de [prograrmarfacil](https://programarfacil.com/esp8266/mqtt-esp8266-raspberry-pi/).
 
-Ahora con un MQTTBox podemos interactuar con nuestra placa Wemos D1 Mini.
+Ahora con MQTTBox podemos interactuar con nuestra placa Wemos D1 Mini.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt11.PNG">
 </p>
 
-# Tablero Hassio 
+# Menú Resumen Hassio 
 
-Ahora que ya tenemos nuestro ESP8266 publicando datos en un topic y subscrito a otro topic para realizar alguna acción, es momento de descubrir el gran poder del archivo configuration.yaml.
+Ahora que ya tenemos nuestro ESP8266 publicando datos en un topic (outTopic) y subscrito a otro topic (inTopic) para realizar alguna acción, es momento de descubrir el gran poder del archivo configuration.yaml.
 
 Ayudado por la documentación de las [integraciones](https://www.home-assistant.io/integrations/) de Hassio 
 
 Si buscamos [mqt](https://www.home-assistant.io/integrations/#search/mqtt) podemos ver todo lo que se puede hacer con esta integración 
 
-Vamos a usar la de [sensor](https://www.home-assistant.io/integrations/sensor.mqtt/) y [switch](https://www.home-assistant.io/integrations/switch.mqtt/) pero hay muchas más opciones.
+Vamos a usar muy superficialmente la de [sensor](https://www.home-assistant.io/integrations/sensor.mqtt/) y la de [switch](https://www.home-assistant.io/integrations/switch.mqtt/), pero hay muchas más opciones.
 
-Con el add-on File Editor, que instalamos antes, accedemos al archivo configuration.yaml dentro de la carpeta config y añadimos estas líneas.
+Con el add-on File Editor, que instalamos antes, accedemos al archivo configuration.yaml dentro de la carpeta config y añadimos estas líneas. Guardamos y el programa nos dirá si hay algún error en lo que hacemos. 
 
 ```
 sensor random:
