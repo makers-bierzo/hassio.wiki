@@ -70,3 +70,52 @@ Si todo ha ido bien deberíamos de establecer la conexión con nuestro broker MQ
 </p>
 
 # Programa de prueba en ESP8266 Wemos D1 Mini 
+
+El código se desarrollo en Visual Studio Code con Platformio y esta [aquí](https://github.com/makers-bierzo/hassio/tree/master/src/hassio_mqtt_01). En el encabezado del código hay una breve descripción de lo que hace y está basado en este post de [prograrmarfacil](https://programarfacil.com/esp8266/mqtt-esp8266-raspberry-pi/).
+
+Ahora con un MQTTBox podemos interactuar con nuestra placa Wemos D1 Mini.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt11.PNG">
+</p>
+
+# Tablero Hassio 
+
+Ahora que ya tenemos nuestro ESP8266 publicando datos en un topic y subscrito a otro topic para realizar alguna acción, es momento de descubrir el gran poder del archivo configuration.yaml.
+
+Ayudado por la documentación de las [integraciones](https://www.home-assistant.io/integrations/) de Hassio 
+
+Si buscamos [mqt](https://www.home-assistant.io/integrations/#search/mqtt) podemos ver todo lo que se puede hacer con esta integración 
+
+Vamos a usar la de [sensor](https://www.home-assistant.io/integrations/sensor.mqtt/) y [switch](https://www.home-assistant.io/integrations/switch.mqtt/) pero hay muchas más opciones.
+
+Con el add-on File Editor, que instalamos antes, accedemos al archivo configuration.yaml dentro de la carpeta config y añadimos estas líneas.
+
+```
+sensor random:
+  platform: mqtt
+  state_topic: "outTopic"
+  name: "MQTT Sensor"
+
+switch:
+  - platform: mqtt
+    name: LED ESP8266
+    state_topic: "inTopic"
+    command_topic: "inTopic"
+    payload_on: "1"
+    payload_off: "0"
+```
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt12.PNG">
+</p>
+
+Después de reiniciar el servidor tendremos acceso, en el menú Resumen, a los datos que nos envía el ESP8266 en el indicador MQTT Sensor. Con el interruptor LED ESP8266 podremos apagar y encender el led integrado de nuestra placa Wemos D1 Mini.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/makers-bierzo/hassio/master/img/mqtt/mqtt10.PNG">
+</p>
+
+
+
+
